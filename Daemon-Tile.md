@@ -1,7 +1,5 @@
 ![Flux Viewer Daemon](https://user-images.githubusercontent.com/26805518/196847762-147efb6c-65ef-4351-97c3-016ad84209b0.PNG)
 
-## Common Flux Daemon Errors
-
 ***
 ### `Daemon sync status - Not Synced`
 
