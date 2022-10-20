@@ -2,7 +2,7 @@
 
 ***
 
-* `Flux Node Status`
+### `Flux Node Status`
 
 Confirmed - the node is working properly and the node has been confirmed on the block chain.
 
@@ -13,7 +13,7 @@ Expired - the node missed it's last confirmation block because of either failed 
 DOS - the node was started before it was ready and wasn't confirmed on the blockchain. The DOS timer lasts 180 blocks. You will not be able to restart the node until that timer is 0 and your issues with the node have been fixed.
 
 ***
-* `Node Maintenance Window`
+### `Node Maintenance Window`
 
 This is the amount of time you have to perform necessary maintenance on your node or network before your node is up to confirm on the blockchain (which is around 120 blocks).
 
