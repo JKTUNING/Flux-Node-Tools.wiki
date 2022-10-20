@@ -1,6 +1,3 @@
-* This page will show the current status of your flux node's benchmarks.
-* It will also show error logs at the bottom of the page of the most recent errors and failed debug lines.
-
 ![Flux Viewer Bench](https://user-images.githubusercontent.com/26805518/196844039-ff18fc04-d41c-4f44-9bdc-ad7d4f88fa7e.PNG)
 
 ## Common Benchmark Errors
