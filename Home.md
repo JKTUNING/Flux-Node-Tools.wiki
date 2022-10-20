@@ -4,5 +4,5 @@ Flux Node View was designed to help Flux node operators with debugging their sys
 
 * [Benchmarks Tile](https://github.com/JKTUNING/Flux-Node-Tools/wiki/Flux-Node-View-Benchmarks)
 * [Daemon Tile](https://github.com/JKTUNING/Flux-Node-Tools/wiki/Daemon-Tile)
-* Node Tile
+* [Node Tile](https://github.com/JKTUNING/Flux-Node-Tools/wiki/Node-Tile)
 * Mowat's Log Viewer
